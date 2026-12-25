@@ -139,4 +139,15 @@
 		(thermal_bridge_angle 45)
 		(uuid "b35acbfc-3775-45a9-93dd-89736e080391")
 	)
+	(model "./MTS-102.step"
+		(offset
+			(xyz 4.7 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
